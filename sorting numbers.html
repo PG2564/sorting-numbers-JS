@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>sorting numbers</title>
+</head>
+<body>
+    <button onclick="ascending()">ascending</button>
+    <button onclick="descending()">descending</button>
+    <h1 id="result"></h1>
+    <script>
+var marks=[27,55,23,10,5,63,77,67,90,33,10]
+
+function ascending(){
+    marks.sort(function(a,b){
+        return a-b
+    })
+    document.getElementById("result").innerHTML=marks
+}
+
+    function descending() {
+        marks.sort(function (a, b) {
+            return b-a
+        })
+        document.getElementById("result").innerHTML = marks
+    }
+
+
+    </script>
+</body>
+</html>
